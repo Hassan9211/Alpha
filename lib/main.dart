@@ -34,6 +34,7 @@ class _MyAppState extends State<MyApp> {
     final double buttonPadding = isMobile ? 20.0 : 16.0;
     
     return MaterialApp(
+      // gxtfrttssr
       theme: ThemeData(
         useMaterial3: true,
       ),
